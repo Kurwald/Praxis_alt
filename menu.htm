@@ -1,0 +1,100 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="GENERATOR" content="Microsoft FrontPage 3.0">
+<title>Neue Seite 4</title>
+<base target="_top">
+<script language="JavaScript">
+
+<!--  zum Verstecken vor alten Browsern #######################################
+aktuell="nix"
+  browserName = navigator.appName;
+  browserVer = parseInt(navigator.appVersion);
+    version = 2;
+    if (browserName == "Netscape" && browserVer >= 3) version = 3;
+    if (browserName == "Microsoft Internet Explorer" && browserVer >= 3) version = 3;
+    if (version == 3) {
+        starton = new Image();
+        starton.src = "but_st2.jpg";
+        startoff = new Image();
+        startoff.src = "but_st1.jpg";
+       
+        leistungon = new Image();
+        leistungon.src = "but_le2.jpg";
+        leistungoff = new Image();
+        leistungoff.src = "but_le1.jpg";
+       
+        lageon = new Image();
+        lageon.src = "but_la~1.jpg";
+        lageoff = new Image();
+        lageoff.src = "but_lage.jpg";
+       
+        praxison = new Image();
+        praxison.src = "but_pr2.jpg";
+        praxisoff = new Image();
+        praxisoff.src = "but_pr1.jpg";
+
+        infoon = new Image();
+        infoon.src = "but_in~1.jpg";
+        infooff = new Image();
+        infooff.src = "but_info.jpg";
+       
+        linkson = new Image();
+        linkson.src = "but_li2.jpg";
+        linksoff = new Image();
+        linksoff.src = "but_li1.jpg";
+       
+       
+        }
+  function mover(imgName) {
+          if (version == 3 && aktuell!=imgName) {
+                imgOn = eval (imgName + "on.src");
+                document [imgName].src = imgOn;
+          }
+    } 
+  function mout(imgName) {
+          if (version == 3 && aktuell!=imgName) {
+                imgOff = eval (imgName + "off.src");
+                document [imgName].src = imgOff;
+          }
+    } 
+  
+//################################################################### -->
+
+</script>
+</head>
+
+<body bgcolor="#FFFFFF" link="#000000" vlink="#000000" background="links_bg.jpg"
+topmargin="0" leftmargin="0" marginheight="0" marginwidth="0">
+
+<table border="0" cellpadding="0" width="231" background="lunge.gif"
+cellspacing="0">
+  <tr>
+    <td width="100%"><img src="linkso.jpg" width="231" height="13"><br><img
+    src="point.gif" width="88" height="43" alt="point.gif (43 Byte)"><img
+    src="atmen.gif" width="95" height="87" alt="atmen.gif (55861 Byte)"></td>
+  </tr>
+</table>
+
+<p><br>
+<a href="main.htm" target="main" onmouseover="mover('start')" onmouseout="mout('start')"><img
+src="but_st1.jpg" width="273" height="35" alt="Zur Startseite" border="0"
+name="start"></a><br>
+<a href="leistung.htm" target="main" onmouseover="mover('leistung')"
+onmouseout="mout('leistung')"><img src="but_le1.jpg" width="273" height="35"
+alt="Unser Leistungsspektrum" border="0" name="leistung"></a><br>
+<a href="lage.htm" target="main" onmouseover="mover('lage')" onmouseout="mout('lage')"><img
+src="but_lage.jpg" width="273" height="35" alt="Wie Sie uns finden" border="0"
+name="lage"></a><br>
+<a href="praxis1.htm" target="main" onmouseover="mover('praxis')"
+onmouseout="mout('praxis')"><img src="but_pr1.jpg" width="273" height="35"
+alt="Meine Mitarbeiterinnen" border="0" name="praxis"></a><br>
+<a href="info.htm" target="main" onmouseover="mover('info')" onmouseout="mout('info')"><img
+src="but_info.jpg" width="273" height="35" alt="Informationen" border="0"
+name="info"></a><br>
+<a href="links.htm" target="main" onmouseover="mover('links')" onmouseout="mout('links')"><img
+src="but_li1.jpg" width="273" height="35" alt="Links" border="0" name="links"></a></p>
+</body>
+</html>
